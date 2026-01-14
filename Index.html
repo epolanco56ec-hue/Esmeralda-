@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Finca La Esmeralda – Premium Ecuadorian Coffee</title>
+  <meta name="description" content="Sustainable, gourmet coffee from the heart of Ecuador’s Intag Valley. Exporting to USA & South Korea.">
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --green-primary: #2e7d32;
+      --green-dark: #1b5e20;
+      --gold-accent: #d4af37;
+      --cream-bg: #f9f5f0;
+      --text-dark: #2c2c2c;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--text-dark);
+      background-color: #fff;
+      scroll-behavior: smooth;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background: var(--green-primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      border: 2px solid var(--green-primary);
+    }
+    .btn:hover {
+      background: transparent;
+      color: var(--green-primary);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--green-primary);
+    }
+    .btn-outline:hover {
+      background: var(--green-primary);
+      color: white;
+    }
+    section {
+      padding: 80px 20px;
+    }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/hero.jpg') center/cover no-repeat;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 3rem;
+      position: relative;
+    }
+    .section-title:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: var(--gold-accent);
+      margin: 10px auto;
+    }
+    .grid {
+      display: grid;
+      gap: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      text-align: center;
+    }
+    .stat-item {
+      padding: 1.5rem;
+      background: var(--cream-bg);
+      border-radius: 12px;
+    }
+    .stat-number {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--green-primary);
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      background: var(--green-dark);
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; }
+      section { padding: 60px 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h1>Finca La Esmeralda</h1>
+      <p>Premium Organic Coffee from the Heart of Ecuador’s Intag Valley — Sustainably Grown, Globally Loved</p>
+      <a href="#markets" class="btn">Explore Global Markets</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" style="background: var(--cream-bg);">
+    <div class="container" style="max-width: 1200px; margin: 0 auto;">
+      <h2 class="section-title">Our Story</h2>
+      <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 3rem;">
+        <div>
+          <p>Since 2010, Finca La Esmeralda has transformed degraded land in Chalguayaco Bajo (Cotacachi, Imbabura) into a thriving agroecological oasis.</p>
+          <p>We grow <strong>Bourbon, Typica, Caturra, and Catuaí</strong> at 1,150m elevation, using ancestral knowledge, organic practices, and full traceability—from seed to cup.</p>
+          <p>Our mission: deliver <em>gourmet coffee with soul</em> while empowering women, restoring ecosystems, and generating clean energy via our 2MW hydrokinetic plant.</p>
+          <br>
+          <a href="#contact" class="btn">Partner With Us</a>
+        </div>
+        <div class="grid" style="grid-template-columns: repeat(2, 1fr);">
+          <img src="img/photo1.jpg" alt="Reforestation">
+          <img src="img/photo2.jpg" alt="Agroforestry system">
+          <img src="img/photo5.jpg" alt="Women workers">
+          <img src="img/photo7.jpg" alt="Training">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Financial Snapshot -->
+  <section id="finance">
+    <div class="container" style="max-width: 1000px; margin: 0 auto;">
+      <h2 class="section-title">Investment & Financial Highlights</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number">2 MW</div>
+          <p>Hydrokinetic Power Plant</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">20 ha</div>
+          <p>Alnus Reforestation (Harvest: 2028)</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">85–88</div>
+          <p>SCA Cupping Score Range</p>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">50K+</div>
+          <p>Annual Green Bean Capacity (lbs)</p>
+        </div>
+      </div>
+      <p style="text-align: center; margin-top: 2rem; font-style: italic;">
+        Fully vertically integrated: farming → processing → export → roasting (USA) → retail (Kansas City).
+      </p>
+    </div>
+  </section>
+
+  <!-- Global Markets -->
+  <section id="markets" style="background: var(--cream-bg);">
+    <div class="container" style="max-width: 1200px; margin: 0 auto;">
+      <h2 class="section-title">Target Markets: USA & South Korea</h2>
+      
+      <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 3rem;">
+        <div>
+          <h3>🇺🇸 United States</h3>
+          <ul style="margin: 1.5rem 0; line-height: 1.7;">
+            <li>• $30B+ annual coffee market</li>
+            <li>• 63% of adults drink coffee daily</li>
+            <li>• 20% YoY growth in specialty segment</li>
+            <li>• Kansas City: 3M metro population, IRS & Federal Reserve HQ</li>
+            <li>• Direct B2B sales to gourmet cafés, chefs, baristas</li>
+          </ul>
+          <img src="img/photo13.jpg" alt="Coffee cherries" style="width:100%; border-radius:10px; margin-top:1rem;">
+        </div>
+        <div>
+          <h3>🇰🇷 South Korea</h3>
+          <ul style="margin: 1.5rem 0; line-height: 1.7;">
+            <li>• Fastest-growing premium coffee market in Asia</li>
+            <li>• Seoul alone: 10,000+ specialty cafés</li>
+            <li>• High willingness to pay for origin-traceable beans</li>
+            <li>• Strong demand for “exotic” single-origin Latin American coffees</li>
+            <li>• Strategic partnerships with Korean importers in development</li>
+          </ul>
+          <img src="img/photo12.jpg" alt="Coffee farm landscape" style="width:100%; border-radius:10px; margin-top:1rem;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container" style="max-width: 1200px; margin: 0 auto;">
+      <h2 class="section-title">From Our Finca to Your Cup</h2>
+      <div class="grid" style="grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1.2rem;">
+        <img src="img/photo3.jpg" alt="Coffee beans">
+        <img src="img/photo4.jpg" alt="Processing">
+        <img src="img/photo8.jpg" alt="Housing support">
+        <img src="img/photo9.jpg" alt="Flowering coffee">
+        <img src="img/photo10.jpg" alt="Harvest">
+        <img src="img/photo11.jpg" alt="Drying marquesina">
+        <img src="img/photo14.jpg" alt="Biodiversity">
+        <img src="img/photo6.jpg" alt="Female empowerment">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="text-align: center; background: var(--green-primary); color: white; padding: 60px 20px;">
+    <h2 style="font-size: 2.2rem; margin-bottom: 1rem;">Ready to Taste the Emerald Difference?</h2>
+    <p style="max-width: 600px; margin: 0 auto 2rem; opacity: 0.9;">Green beans available in 0.5kg to 50kg bags. Custom roasting & logistics to USA/Korea.</p>
+    <a href="#contact" class="btn btn-outline">Request Samples or Pricing</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container" style="max-width: 800px; margin: 0 auto; text-align: center;">
+      <h2 class="section-title">Contact Us</h2>
+      <p><strong>Ecuador:</strong> Chalguayaco Bajo, Cotacachi, Imbabura<br>
+         📞 +593 999376266 | ✉️ oeog12@gmail.com</p>
+      <p><strong>USA:</strong> P.O. Box 4463, Olathe, KS 66063<br>
+         📞 +1 (913) 526-9694 | ✉️ gbcompanykc@gmail.com</p>
+      <p>🌐 <a href="http://www.greenbeankc.com" style="color: var(--green-primary); text-decoration: underline;">www.greenbeankc.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Finca La Esmeralda – Green Bean Company – Hydrokinetic S.A.<br>
+       “Del centro del mundo al centro de USA”</p>
+  </footer>
+
+  <script>
+    // Simple scroll animation enhancement
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
